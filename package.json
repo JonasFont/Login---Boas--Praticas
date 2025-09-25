@@ -16,6 +16,7 @@
     "express": "^5.1.0",
     "express-rate-limit": "^8.1.0",
     "helmet": "^8.1.0",
+    "prompt-sync": "^4.2.0",
     "sqlite3": "^5.1.7"
   }
 }
